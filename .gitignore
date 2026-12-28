@@ -1,0 +1,38 @@
+# KiCad temporary and local files
+# https://docs.kicad.org/ — project-local settings and autosaves are not design source
+
+*.kicad_prl
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_pro-bak
+*.sch-bak
+*.bak
+*.bck
+*.000
+*-bak
+*-backups
+*-cache*
+_autosave-*
+*-save.pro
+*-save.kicad_pcb
+*.tmp
+*~
+~*.lck
+*.lck
+fp-info-cache
+\#auto_saved_files\#
+
+# Exported netlist, autorouter, and BOM (regenerated from the schematic)
+*.net
+*.dsn
+*.ses
+*.xml
+*.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+__pycache__/
+*.log
