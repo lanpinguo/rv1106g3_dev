@@ -26,7 +26,7 @@ Full-featured **4-layer** development and verification carrier board for the [mo
 
 | Parameter | Value |
 | --- | --- |
-| Dimensions | `118.0 x 102.0 mm` |
+| Dimensions | `85.0 x 50.0 mm` (R2 mm corner fillets) |
 | Layer Count | 4 Layers (`F.Cu` / `In1.Cu` GND / `In2.Cu` PWR / `B.Cu`) |
 | Material | FR-4 (Dk 4.5, Df 0.02) |
 | Board Thickness | `1.6 mm` |
